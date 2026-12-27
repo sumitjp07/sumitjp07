@@ -13,7 +13,7 @@ I'm a B.Tech Computer Science student at Pimpri Chinchwad University, Pune (2026
 | Pull request | What it does | Status |
 | :-- | :-- | :-- |
 | [wizlets #18](https://github.com/SathvikaSingoti/wizlets/pull/18) | The dashboard now shows which phones are still getting ready | Merged |
-| [AI-dev-assistant #1980](https://github.com/imDarshanGK/AI-dev-assistant/pull/1980) | Moves repeated file validation logic into shared helpers | Open |
+| [AI-dev-assistant #1980](https://github.com/imDarshanGK/AI-dev-assistant/pull/1980) | Moves repeated file validation logic into shared helpers | Merged |
 | [klicky #524](https://github.com/Muneer320/klicky/pull/524) | Documentation link and Markdown checks for CI, with tests | Open |
 <!-- PRS:END -->
 
