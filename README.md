@@ -36,6 +36,10 @@ Role and salary analysis of a Kaggle data science jobs dataset: 9,355 rows, 5,34
 
 Built during the IBM SkillsBuild Data Analytics with AI internship (BharatCares and AICTE).
 
+### [DSA practice](https://github.com/sumitjp07/dsa-python-solutions)
+
+Python solutions to problems from LeetCode, HackerRank, CodeChef and HackerEarth, each with its time and space complexity noted.
+
 ## Tools, and where I've used them
 
 | Tool | Where |
