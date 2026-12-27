@@ -1,90 +1,57 @@
-<div align="center">
+# Hi, I'm Sumit Jitendra Patil 👋
 
-<img src="header_3d.svg" alt="Sumit Jitendra Patil — Portfolio Specification" width="100%" />
+**B.Tech CSE student at Pimpri Chinchwad University (PCU), Pune**  
+📍 Pune, India · 🌐 [Portfolio](https://sumitjp07.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/sumitp2007/)
 
-<br/><br/>
+I am learning Python and AI/ML, building in public through open source. I enjoy understanding how real projects work, making small, careful contributions, and improving through code review.
 
-<!-- Official Crisp Connect Badges -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/sumitp2007/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/sumitjp07" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="mailto:sumitj.patil2007@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="https://sumitjp07.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Pune%2C%20India-0F172A?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-</p>
+## 🌱 About me
 
----
+- 🎓 B.Tech in Computer Science and Engineering at PCU, Pune
+- 🐍 Currently learning Python and AI/ML
+- 🤝 Contributing to open source and learning from maintainers and reviewers
+- 🛠️ Interested in practical AI applications, automation, and developer tools
+- 📝 Building in public: sharing projects and contributions as I learn
 
-<!-- 3 Architectural Pillars -->
-| 01 / ARCHITECTURE | 02 / CORE SYSTEMS | 03 / VERIFICATION |
-|:---|:---|:---|
-| **Autonomous Multi-Agent AI**<br/>LangGraph cyclic state machines &amp; tool layers | **Backend &amp; Algorithm Design**<br/>Python, FastAPI, C++, Data Structures &amp; SQL | **Mathematical Guardrails**<br/>Arithmetic &amp; calculation checks |
+## 🤝 Open source — KWoC 2026
 
----
+I am participating in **Kharagpur Winter of Code (KWoC) 2026** and contributing to open-source projects.
 
-</div>
+### Merged contribution
 
-### 👨‍💻 About Me
+- ✅ [wizlets #18 — Make it clear when a phone is still getting ready](https://github.com/SathvikaSingoti/wizlets/pull/18)
 
-I am a Computer Science & Engineering undergraduate at **Pimpri Chinchwad University (PCU), Pune** (Batch of 2026–2029), with an 81.41% CSE diploma background.
+### Open pull requests
 
-My engineering focus centers on **Autonomous Multi-Agent Systems**, **Deterministic LLM Architectures**, and **Data Intelligence Pipelines**. Rather than relying on fragile prompt chains, I build cyclic state machines that execute deterministic statistical tools and add calculation checks to help verify results.
+- 🔄 [klicky #524 — ci: add reliable documentation link and Markdown checks](https://github.com/Muneer320/klicky/pull/524)
+- 🔄 [AI-dev-assistant #1980 — refactor(file-validator): extract shared suffix and upload-error helpers](https://github.com/imDarshanGK/AI-dev-assistant/pull/1980)
 
-Currently seeking **AI Agent Engineer**, **Applied AI**, or **Software Development** intern roles.
+## 🚀 Projects
 
----
+### [InsightFlow](https://github.com/sumitjp07/insightflow-multiagent)
+A learning project exploring multi-agent workflows with Python. I am using it to understand how agents, tools, and orchestration fit together in an AI application.
 
-### ⚡ Selected Systems & Flagship Projects
+### [AI Job Market Skill Demand Analyzer](https://github.com/sumitjp07/AI-Job-Market-Skill-Demand-Analyzer)
+A Python project that analyses job-market data to identify skills that are in demand, helping me practise data handling and analysis.
 
-- **[InsightFlow](https://github.com/sumitjp07/insightflow-multiagent)** — Autonomous multi-agent AI data research platform built on LangGraph, FastAPI, and Google Gemini. Features 5 specialized agents (Planner, Analyst, Researcher, Evaluator, Reporter) with cyclic state machines, a defined set of tools, and an automated critic that performs **calculation checks** against Pandas results. Includes a dark-mode workspace and PDF report generation.
+## 🧰 Skills
 
-- **[AI Job Market Demand Analyzer](https://github.com/sumitjp07/AI-Job-Market-Skill-Demand-Analyzer)** — End-to-end data intelligence workflow analyzing 9,355+ structured job records from 2020–2023. Benchmarked 3 classification models (Random Forest, Linear SVM, Logistic Regression) for role prediction and engineered an automated skill-gap diagnostic engine (built under the *IBM SkillsBuild & BharatCares* initiative).
+- **Languages:** Python, JavaScript
+- **Tools:** Git, GitHub
+- **Currently learning:** AI/ML fundamentals and applying them in small projects
 
----
+## 📚 Currently learning
 
-### 🛠️ Technical Competencies
+- Python, with a focus on writing clear, maintainable code
+- AI/ML fundamentals
+- Open-source workflows: issues, branches, pull requests, and code review
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,cpp,c,git,github,linux,sqlite,mysql,vscode,postman" alt="Tech Stack Icons" />
-</p>
+## 📫 Contact
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/LangGraph-FF9900?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+- 💼 LinkedIn: [linkedin.com/in/sumitp2007](https://www.linkedin.com/in/sumitp2007/)
+- 🌐 Portfolio: [sumitjp07.vercel.app](https://sumitjp07.vercel.app)
+- 🐙 GitHub: [@sumitjp07](https://github.com/sumitjp07)
 
 ---
 
-### 🎓 Experience & Education
-
-| Role | Organisation | Period |
-|:---|:---|:---|
-| **B.Tech, Computer Science & Engineering** | Pimpri Chinchwad University, Pune | 2026 – 2029 |
-| **Data Analytics with AI Academic Intern** | IBM SkillsBuild · AICTE · BharatCares | Aug – Sep 2026 |
-| **Web Development Intern** | Anishree Technologies LLP | Jun – Aug 2025 |
-| **Diploma, Computer Science & Engineering** | Tulsiramji Gaikwad-Patil Polytechnic, Nagpur | 2023 – 2026 · 81.41% |
-
-
----
-
-<div align="center">
-<sub>Designed with architectural restraint &nbsp;•&nbsp; Available for engineering roles &nbsp;•&nbsp; Pune, India</sub>
-</div>
+*Learning in public, one contribution at a time.*
