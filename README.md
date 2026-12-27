@@ -30,7 +30,7 @@
 <!-- 3 Architectural Pillars -->
 | 01 / ARCHITECTURE | 02 / CORE SYSTEMS | 03 / VERIFICATION |
 |:---|:---|:---|
-| **Autonomous Multi-Agent AI**<br/>LangGraph cyclic state machines &amp; tool layers | **Backend &amp; Algorithm Design**<br/>Python, FastAPI, C++, Data Structures &amp; SQL | **Mathematical Guardrails**<br/>Audited arithmetic &amp; zero-hallucination pipelines |
+| **Autonomous Multi-Agent AI**<br/>LangGraph cyclic state machines &amp; tool layers | **Backend &amp; Algorithm Design**<br/>Python, FastAPI, C++, Data Structures &amp; SQL | **Mathematical Guardrails**<br/>Arithmetic &amp; calculation checks |
 
 ---
 
@@ -40,7 +40,7 @@
 
 I am a Computer Science & Engineering undergraduate at **Pimpri Chinchwad University (PCU), Pune** (Batch of 2026–2029), with an 81.41% CSE diploma background.
 
-My engineering focus centers on **Autonomous Multi-Agent Systems**, **Deterministic LLM Architectures**, and **Data Intelligence Pipelines**. Rather than relying on fragile prompt chains, I build cyclic state machines that execute deterministic statistical tools and enforce mathematical audit guardrails to guarantee zero hallucination.
+My engineering focus centers on **Autonomous Multi-Agent Systems**, **Deterministic LLM Architectures**, and **Data Intelligence Pipelines**. Rather than relying on fragile prompt chains, I build cyclic state machines that execute deterministic statistical tools and add calculation checks to help verify results.
 
 Currently seeking **AI Agent Engineer**, **Applied AI**, or **Software Development** intern roles.
 
@@ -48,7 +48,7 @@ Currently seeking **AI Agent Engineer**, **Applied AI**, or **Software Developme
 
 ### ⚡ Selected Systems & Flagship Projects
 
-- **[InsightFlow](https://github.com/sumitjp07/insightflow-multiagent)** — Autonomous multi-agent AI data research platform built on LangGraph, FastAPI, and Google Gemini. Features 5 specialized agents (Planner, Analyst, Researcher, Evaluator, Reporter) with cyclic state machines, a closed-world tool layer (zero remote code execution risk), and an automated critic achieving **100.0% calculation accuracy** against Pandas ground truth. Includes an enterprise dark-mode workspace and 1-click executive PDF generation.
+- **[InsightFlow](https://github.com/sumitjp07/insightflow-multiagent)** — Autonomous multi-agent AI data research platform built on LangGraph, FastAPI, and Google Gemini. Features 5 specialized agents (Planner, Analyst, Researcher, Evaluator, Reporter) with cyclic state machines, a defined set of tools, and an automated critic that performs **calculation checks** against Pandas results. Includes a dark-mode workspace and PDF report generation.
 
 - **[AI Job Market Demand Analyzer](https://github.com/sumitjp07/AI-Job-Market-Skill-Demand-Analyzer)** — End-to-end data intelligence workflow analyzing 9,355+ structured job records from 2020–2023. Benchmarked 3 classification models (Random Forest, Linear SVM, Logistic Regression) for role prediction and engineered an automated skill-gap diagnostic engine (built under the *IBM SkillsBuild & BharatCares* initiative).
 
