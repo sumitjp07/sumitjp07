@@ -26,12 +26,9 @@ NOTES = {
 ROOT = Path(__file__).resolve().parent.parent
 LETTERING = json.loads((ROOT / "scripts" / "lettering.json").read_text())
 
-THEMES = {
-    "dark": dict(fg="#e6edf3", muted="#9198a1", line="#3d444d", bg="#0d1117",
-                 merged="#a371f7", open="#3fb950", add="#3fb950", cut="#f85149"),
-    "light": dict(fg="#1f2328", muted="#59636e", line="#c4cbd3", bg="#ffffff",
-                  merged="#8250df", open="#1a7f37", add="#1a7f37", cut="#d1242f"),
-}
+# The header is a dark panel on both GitHub themes.
+BG, FG, MUTED, TRACK = "#0a0e17", "#f0f6fc", "#9198a1", "#3d444d"
+PURPLE, GREEN, RED, BLUE = "#a371f7", "#3fb950", "#f85149", "#58a6ff"
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 
@@ -68,80 +65,93 @@ def fetch_pull_requests(limit=8):
     return found
 
 
-def header_svg(prs, theme):
-    """A git graph: one branch per pull request, merged ones rejoin main."""
-    c = THEMES[theme]
-    main_y, out = 328, []
+def header_svg(prs):
+    """A git graph on a dark panel: one branch per pull request, merged ones rejoin main."""
+    main_y, out = 340, []
     shown = sorted(prs, key=lambda p: p["created"])[-4:]  # oldest on the left
-    slot = 1050 / max(len(shown), 1)
+    slot = 1020 / max(len(shown), 1)
 
-    def path(d, colour, delay, width=4, seconds=0.6):
+    def draw(d, colour, delay, width, opacity=1.0):
         out.append(f'<path d="{d}" pathLength="1" fill="none" stroke="{colour}" stroke-width="{width}" '
-                   f'stroke-linecap="round" class="draw" style="animation-duration:{seconds}s;animation-delay:{delay:.2f}s"/>')
+                   f'stroke-opacity="{opacity}" stroke-linecap="round" class="draw" style="animation-delay:{delay:.2f}s"/>')
 
-    def dot(x, y, colour, delay, r=8, fill=None):
-        out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="{fill or colour}" stroke="{colour}" '
-                   f'stroke-width="3.5" class="pop" style="animation-delay:{delay:.2f}s"/>')
+    def dot(x, y, colour, delay, r=7, fill=BG):
+        out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="{fill}" stroke="{colour}" stroke-width="3.5" '
+                   f'class="pop" style="animation-delay:{delay:.2f}s"/>')
 
-    def text(x, y, body, size, colour, family=MONO, weight=400, delay=0.0):
-        out.append(f'<text x="{x:.0f}" y="{y:.0f}" font-family="{family}" font-size="{size}" font-weight="{weight}" '
+    def text(x, y, body, size, colour, delay, weight=400):
+        out.append(f'<text x="{x:.0f}" y="{y:.0f}" font-family="{MONO}" font-size="{size}" font-weight="{weight}" '
                    f'fill="{colour}" class="pop" style="animation-delay:{delay:.2f}s">{body}</text>')
 
-    path(f"M40 {main_y} H1160", c["line"], 0, seconds=0.9)
-    out.append(f'<path d="M1150 {main_y - 9} L1164 {main_y} L1150 {main_y + 9}" fill="none" stroke="{c["line"]}" '
+    def lights(d, colour, delay, seconds, count):
+        """Small lights that keep travelling along a line."""
+        for n in range(count):
+            out.append(f'<g class="light" style="animation-delay:{delay:.2f}s">'
+                       f'<circle r="10" fill="{colour}" opacity="0.35"/><circle r="4" fill="#ffffff"/>'
+                       f'<animateMotion dur="{seconds}s" begin="-{seconds * n / count:.2f}s" repeatCount="indefinite" path="{d}"/></g>')
+
+    main_line = f"M48 {main_y} H1150"
+    draw(main_line, TRACK, 0, 4)
+    out.append(f'<path d="M1140 {main_y - 9} L1154 {main_y} L1140 {main_y + 9}" fill="none" stroke="{TRACK}" '
                'stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>')
-    text(40, main_y + 30, "main", 19, c["muted"])
-    dot(62, main_y, c["muted"], 0.1, r=7, fill=c["bg"])
+    lights(main_line, BLUE, 1.0, 8, 2)
+    text(48, main_y + 32, "main", 19, MUTED, 0)
 
     for i, pr in enumerate(shown):
         up = i % 2 == 0
         lane = main_y - 80 if up else main_y + 80
-        start = 110 + i * slot
-        run_from, run_to = start + 62, start + slot * 0.74
+        start = 130 + i * slot
+        run_from, run_to = start + 62, start + slot * 0.70
         delay = 0.5 + i * 0.45
-        colour = c["merged"] if pr["merged"] else c["open"]
+        colour = PURPLE if pr["merged"] else GREEN
         branch = f"M{start:.0f} {main_y} C{start + 34:.0f} {main_y} {start + 28:.0f} {lane} {run_from:.0f} {lane} H{run_to:.0f}"
         if pr["merged"]:
-            end = run_to + 62
-            branch += f" C{run_to + 34:.0f} {lane} {run_to + 28:.0f} {main_y} {end:.0f} {main_y}"
-        path(branch, colour, delay, seconds=0.9)
-        dot(start, main_y, c["muted"], delay, r=7, fill=c["bg"])
+            branch += f" C{run_to + 34:.0f} {lane} {run_to + 28:.0f} {main_y} {run_to + 62:.0f} {main_y}"
+        draw(branch, colour, delay, 16, 0.2)  # soft glow under the line
+        draw(branch, colour, delay, 4.5)
+        dot(start, main_y, MUTED, delay)
 
         count = max(1, min(pr["commits"], 5))  # one dot per commit, at most five
         for n in range(count):
-            dot(run_from + (run_to - run_from - 26) * (n + 0.5) / count, lane, colour, delay + 0.3 + n * 0.08, r=7, fill=c["bg"])
+            dot(run_from + (run_to - run_from - 26) * (n + 0.5) / count, lane, colour, delay + 0.3 + n * 0.08)
+        lights(branch, colour, delay + 1.0, 2.8, 2)
 
         if pr["merged"]:
-            dot(run_to + 62, main_y, colour, delay + 0.85, r=11)
+            out.append(f'<circle cx="{run_to + 62:.0f}" cy="{main_y}" r="21" fill="{colour}" opacity="0.22"/>')
+            dot(run_to + 62, main_y, colour, delay + 0.85, r=11, fill=colour)
         else:
-            out.append(f'<path d="M{run_to:.0f} {lane} C{run_to + 40:.0f} {lane} {run_to + 30:.0f} {main_y} {run_to + 68:.0f} {main_y}" '
-                       f'fill="none" stroke="{colour}" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round" opacity="0.6"/>')
-            out.append(f'<circle cx="{run_to:.0f}" cy="{lane}" r="11" fill="none" stroke="{colour}" stroke-width="3" class="pulse"/>')
-            dot(run_to, lane, colour, delay + 0.8, r=10)
+            for wait in (2.4, 3.6):
+                out.append(f'<circle cx="{run_to:.0f}" cy="{lane}" r="11" fill="none" stroke="{colour}" '
+                           f'stroke-width="2.5" class="pulse" style="animation-delay:{wait}s"/>')
+            dot(run_to, lane, colour, delay + 0.8, r=10, fill=colour)
 
         name = f'{pr["repo"].split("/")[1]} #{pr["number"]}'
         x = min(run_from - 6, 1170 - len(name) * 13.4)
-        top = lane - 56 if up else lane + 40
-        text(x, top, escape(name), 22, c["fg"], weight=700, delay=delay + 0.4)
+        top = lane - 56 if up else lane + 42
+        text(x, top, escape(name), 22, FG, delay + 0.4, weight=700)
         stats = (f'<tspan fill="{colour}">{"merged" if pr["merged"] else "open"}</tspan>'
-                 f'<tspan dx="14" fill="{c["add"]}">+{pr["additions"]:,}</tspan>'
-                 f'<tspan dx="8" fill="{c["cut"]}">\u2212{pr["deletions"]:,}</tspan>')
-        text(x, top + 27, stats, 19, c["muted"], delay=delay + 0.5)
+                 f'<tspan dx="14" fill="{GREEN}">+{pr["additions"]:,}</tspan>'
+                 f'<tspan dx="8" fill="{RED}">\u2212{pr["deletions"]:,}</tspan>')
+        text(x, top + 27, stats, 19, MUTED, delay + 0.5)
 
-    scale = min(86 / LETTERING["upm"], 1120 / LETTERING["width"])
+    scale = min(86 / LETTERING["upm"], 1100 / LETTERING["width"])
     label = escape(f'{LETTERING["text"]}. {TAGLINE}')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 488" width="1200" height="488" role="img" aria-label="{label}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 524" width="1200" height="524" role="img" aria-label="{label}">
 <style>
-.draw{{animation-name:draw;animation-timing-function:ease-in-out;animation-fill-mode:backwards}}
+.draw{{animation:draw .9s ease-in-out backwards}}
 .pop{{animation:pop .35s ease-out backwards}}
-.pulse{{transform-box:fill-box;transform-origin:center;opacity:.35;animation:pulse 2.4s ease-out 2.6s infinite}}
+.light{{animation:pop .5s ease-out backwards}}
+.pulse{{transform-box:fill-box;transform-origin:center;opacity:0;animation:pulse 2.4s ease-out infinite}}
 @keyframes draw{{from{{stroke-dasharray:1 1;stroke-dashoffset:1}}to{{stroke-dasharray:1 1;stroke-dashoffset:0}}}}
 @keyframes pop{{from{{opacity:0}}}}
-@keyframes pulse{{0%{{transform:scale(1);opacity:.8}}100%{{transform:scale(2.3);opacity:0}}}}
-@media (prefers-reduced-motion:reduce){{.draw,.pop,.pulse{{animation:none}}}}
+@keyframes pulse{{0%{{transform:scale(1);opacity:.85}}100%{{transform:scale(2.8);opacity:0}}}}
+@media (prefers-reduced-motion:reduce){{.draw,.pop,.pulse{{animation:none}}.light{{display:none}}}}
 </style>
-<path transform="translate(40 92) scale({scale:.5f})" fill="{c["fg"]}" d="{LETTERING["d"]}"/>
-<text x="42" y="138" font-family="{SANS}" font-size="25" fill="{c["muted"]}">{escape(TAGLINE)}</text>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/></pattern></defs>
+<rect x="1" y="1" width="1198" height="522" rx="16" fill="{BG}" stroke="{TRACK}" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="522" rx="16" fill="url(#grid)"/>
+<path transform="translate(48 106) scale({scale:.5f})" fill="{FG}" d="{LETTERING["d"]}"/>
+<text x="50" y="152" font-family="{SANS}" font-size="25" fill="{MUTED}">{escape(TAGLINE)}</text>
 {chr(10).join(out)}
 </svg>
 '''
@@ -162,8 +172,9 @@ def main():
     if not prs:
         print("No pull requests returned, leaving files as they are.")
         return
-    for theme in THEMES:
-        (ROOT / "assets" / f"header-{theme}.svg").write_text(header_svg(prs, theme), encoding="utf-8")
+    svg = header_svg(prs)
+    for theme in ("dark", "light"):
+        (ROOT / "assets" / f"header-{theme}.svg").write_text(svg, encoding="utf-8")
     readme = ROOT / "README.md"
     updated = re.sub(
         r"(<!-- PRS:START -->).*?(<!-- PRS:END -->)",
