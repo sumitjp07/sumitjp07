@@ -45,7 +45,7 @@
 <circle cx="708" cy="420" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:3.6s"/>
 <circle cx="708" cy="420" r="10" fill="#3fb950" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.75s"/>
 <text x="526" y="462" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:1.35s">klicky #524</text>
-<text x="526" y="489" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.45s"><tspan fill="#3fb950">open</tspan><tspan dx="14" fill="#3fb950">+1,106</tspan><tspan dx="8" fill="#f85149">−20</tspan></text>
+<text x="526" y="489" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.45s"><tspan fill="#3fb950">open</tspan><tspan dx="14" fill="#3fb950">+640</tspan><tspan dx="8" fill="#f85149">−21</tspan></text>
 <path d="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
 <path d="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
 <circle cx="810" cy="340" r="7" fill="#0a0e17" stroke="#9198a1" stroke-width="3.5" class="pop" style="animation-delay:1.40s"/>
