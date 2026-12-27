@@ -46,15 +46,15 @@
 <circle cx="708" cy="420" r="10" fill="#3fb950" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.75s"/>
 <text x="526" y="462" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:1.35s">klicky #524</text>
 <text x="526" y="489" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.45s"><tspan fill="#3fb950">open</tspan><tspan dx="14" fill="#3fb950">+1,106</tspan><tspan dx="8" fill="#f85149">−20</tspan></text>
-<path d="M810 340 C844 340 838 260 872 260 H1048" pathLength="1" fill="none" stroke="#3fb950" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
-<path d="M810 340 C844 340 838 260 872 260 H1048" pathLength="1" fill="none" stroke="#3fb950" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
+<path d="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
+<path d="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
 <circle cx="810" cy="340" r="7" fill="#0a0e17" stroke="#9198a1" stroke-width="3.5" class="pop" style="animation-delay:1.40s"/>
-<circle cx="947" cy="260" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.70s"/>
-<g class="light" style="animation-delay:2.40s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M810 340 C844 340 838 260 872 260 H1048"/></g>
-<g class="light" style="animation-delay:2.40s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M810 340 C844 340 838 260 872 260 H1048"/></g>
-<circle cx="1048" cy="260" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:2.4s"/>
-<circle cx="1048" cy="260" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:3.6s"/>
-<circle cx="1048" cy="260" r="10" fill="#3fb950" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:2.20s"/>
+<circle cx="910" cy="260" r="7" fill="#0a0e17" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:1.70s"/>
+<circle cx="984" cy="260" r="7" fill="#0a0e17" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:1.78s"/>
+<g class="light" style="animation-delay:2.40s"><circle r="10" fill="#a371f7" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340"/></g>
+<g class="light" style="animation-delay:2.40s"><circle r="10" fill="#a371f7" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340"/></g>
+<circle cx="1110" cy="340" r="21" fill="#a371f7" opacity="0.22"/>
+<circle cx="1110" cy="340" r="11" fill="#a371f7" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:2.25s"/>
 <text x="866" y="204" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:1.80s">AI-dev-assistant #1980</text>
-<text x="866" y="231" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.90s"><tspan fill="#3fb950">open</tspan><tspan dx="14" fill="#3fb950">+28</tspan><tspan dx="8" fill="#f85149">−24</tspan></text>
+<text x="866" y="231" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.90s"><tspan fill="#a371f7">merged</tspan><tspan dx="14" fill="#3fb950">+28</tspan><tspan dx="8" fill="#f85149">−24</tspan></text>
 </svg>
