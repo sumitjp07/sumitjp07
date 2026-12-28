@@ -145,7 +145,6 @@ def header_svg(prs):
 @keyframes draw{{from{{stroke-dasharray:1 1;stroke-dashoffset:1}}to{{stroke-dasharray:1 1;stroke-dashoffset:0}}}}
 @keyframes pop{{from{{opacity:0}}}}
 @keyframes pulse{{0%{{transform:scale(1);opacity:.85}}100%{{transform:scale(2.8);opacity:0}}}}
-@media (prefers-reduced-motion:reduce){{.draw,.pop,.pulse{{animation:none}}.light{{display:none}}}}
 </style>
 <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/></pattern></defs>
 <rect x="1" y="1" width="1198" height="522" rx="16" fill="{BG}" stroke="{TRACK}" stroke-width="2"/>
