@@ -5,9 +5,11 @@
 
 I'm a B.Tech Computer Science student at Pimpri Chinchwad University, Pune (2026–2029). I learn Python and machine learning by building things and by sending pull requests to projects other people maintain, then fixing what review turns up. This winter I'm taking part in Kharagpur Winter of Code (KWoC) 2026.
 
-[Portfolio](https://sumitjp07.vercel.app) and [LinkedIn](https://www.linkedin.com/in/sumitp2007/)
+[Portfolio](https://sumitjp07.vercel.app) and [LinkedIn](https://www.linkedin.com/in/sumitp2007/) and [KWoC 2026 blog](https://dev.to/sumitjp07/my-kwoc-2026-journey-from-a-closed-pr-to-two-merged-pull-requests-a64)
 
 ## Pull requests
+
+As a beginner open-source contributor in KWoC 2026, my registered KWoC contributions include the merged ChurchCRM pull requests [#14622](https://github.com/ChurchCRM/CRM/pull/14622) and [#14623](https://github.com/ChurchCRM/CRM/pull/14623). The merged [AI-dev-assistant #1980](https://github.com/imDarshanGK/AI-dev-assistant/pull/1980) and [wizlets #18](https://github.com/SathvikaSingoti/wizlets/pull/18) were outside KWoC.
 
 <!-- PRS:START -->
 | Pull request | What it does | Status |
@@ -15,7 +17,7 @@ I'm a B.Tech Computer Science student at Pimpri Chinchwad University, Pune (2026
 | [CRM #14622](https://github.com/ChurchCRM/CRM/pull/14622) | test(cypress): restore Hart assertion in repeated-check preview | Merged |
 | [AI-dev-assistant #1980](https://github.com/imDarshanGK/AI-dev-assistant/pull/1980) | Moves repeated file validation logic into shared helpers | Merged |
 | [wizlets #18](https://github.com/SathvikaSingoti/wizlets/pull/18) | The dashboard now shows which phones are still getting ready | Merged |
-| [CRM #14623](https://github.com/ChurchCRM/CRM/pull/14623) | test(php): cover outage fallback when renderer throws | Open |
+| [CRM #14623](https://github.com/ChurchCRM/CRM/pull/14623) | test(php): cover outage fallback when renderer throws | Merged |
 | [docs.churchcrm.io #549](https://github.com/ChurchCRM/docs.churchcrm.io/pull/549) | docs: problem payments leave US statements and Payments to Confirm lists | Open |
 | [register #68174](https://github.com/is-a-dev/register/pull/68174) | Add sumitp.is-a.dev | Open |
 | [klicky #524](https://github.com/Muneer320/klicky/pull/524) | Documentation link and Markdown checks for CI, with tests | Open |
@@ -55,3 +57,9 @@ Python solutions to problems from LeetCode, HackerRank, CodeChef and HackerEarth
 | GitHub Actions | klicky #524, this profile |
 
 <sub>The graph at the top is drawn from my real pull requests by <a href="scripts/build_profile.py">a small Python script</a> that runs daily.</sub>
+
+## Contact
+
+- [Portfolio](https://sumitjp07.vercel.app)
+- [LinkedIn](https://www.linkedin.com/in/sumitp2007/)
+- Blog: [My KWoC 2026 journey: from a closed PR to two merged pull requests](https://dev.to/sumitjp07/my-kwoc-2026-journey-from-a-closed-pr-to-two-merged-pull-requests-a64)
