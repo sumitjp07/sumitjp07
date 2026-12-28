@@ -18,42 +18,49 @@
 <g class="light" style="animation-delay:1.00s"><circle r="10" fill="#58a6ff" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="8s" begin="-0.00s" repeatCount="indefinite" path="M48 340 H1150"/></g>
 <g class="light" style="animation-delay:1.00s"><circle r="10" fill="#58a6ff" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="8s" begin="-4.00s" repeatCount="indefinite" path="M48 340 H1150"/></g>
 <text x="48" y="372" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:0.00s">main</text>
-<path d="M130 340 C164 340 158 260 192 260 H368 C402 260 396 340 430 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:0.50s"/>
-<path d="M130 340 C164 340 158 260 192 260 H368 C402 260 396 340 430 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:0.50s"/>
+<path d="M130 340 C164 340 158 260 192 260 H308" pathLength="1" fill="none" stroke="#3fb950" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:0.50s"/>
+<path d="M130 340 C164 340 158 260 192 260 H308" pathLength="1" fill="none" stroke="#3fb950" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:0.50s"/>
 <circle cx="130" cy="340" r="7" fill="#0a0e17" stroke="#9198a1" stroke-width="3.5" class="pop" style="animation-delay:0.50s"/>
-<circle cx="217" cy="260" r="7" fill="#0a0e17" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:0.80s"/>
-<circle cx="267" cy="260" r="7" fill="#0a0e17" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:0.88s"/>
-<circle cx="317" cy="260" r="7" fill="#0a0e17" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:0.96s"/>
-<g class="light" style="animation-delay:1.50s"><circle r="10" fill="#a371f7" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M130 340 C164 340 158 260 192 260 H368 C402 260 396 340 430 340"/></g>
-<g class="light" style="animation-delay:1.50s"><circle r="10" fill="#a371f7" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M130 340 C164 340 158 260 192 260 H368 C402 260 396 340 430 340"/></g>
-<circle cx="430" cy="340" r="21" fill="#a371f7" opacity="0.22"/>
-<circle cx="430" cy="340" r="11" fill="#a371f7" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:1.35s"/>
-<text x="186" y="204" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:0.90s">wizlets #18</text>
-<text x="186" y="231" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.00s"><tspan fill="#a371f7">merged</tspan><tspan dx="14" fill="#3fb950">+61</tspan><tspan dx="8" fill="#f85149">−13</tspan></text>
-<path d="M470 340 C504 340 498 420 532 420 H708" pathLength="1" fill="none" stroke="#3fb950" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:0.95s"/>
-<path d="M470 340 C504 340 498 420 532 420 H708" pathLength="1" fill="none" stroke="#3fb950" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:0.95s"/>
-<circle cx="470" cy="340" r="7" fill="#0a0e17" stroke="#9198a1" stroke-width="3.5" class="pop" style="animation-delay:0.95s"/>
-<circle cx="547" cy="420" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.25s"/>
-<circle cx="577" cy="420" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.33s"/>
-<circle cx="607" cy="420" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.41s"/>
-<circle cx="637" cy="420" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.49s"/>
-<circle cx="667" cy="420" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.57s"/>
-<g class="light" style="animation-delay:1.95s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M470 340 C504 340 498 420 532 420 H708"/></g>
-<g class="light" style="animation-delay:1.95s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M470 340 C504 340 498 420 532 420 H708"/></g>
-<circle cx="708" cy="420" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:2.4s"/>
-<circle cx="708" cy="420" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:3.6s"/>
-<circle cx="708" cy="420" r="10" fill="#3fb950" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.75s"/>
-<text x="526" y="462" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:1.35s">klicky #524</text>
-<text x="526" y="489" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.45s"><tspan fill="#3fb950">open</tspan><tspan dx="14" fill="#3fb950">+640</tspan><tspan dx="8" fill="#f85149">−21</tspan></text>
-<path d="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
-<path d="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
-<circle cx="810" cy="340" r="7" fill="#0a0e17" stroke="#9198a1" stroke-width="3.5" class="pop" style="animation-delay:1.40s"/>
-<circle cx="910" cy="260" r="7" fill="#0a0e17" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:1.70s"/>
-<circle cx="984" cy="260" r="7" fill="#0a0e17" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:1.78s"/>
-<g class="light" style="animation-delay:2.40s"><circle r="10" fill="#a371f7" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340"/></g>
-<g class="light" style="animation-delay:2.40s"><circle r="10" fill="#a371f7" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M810 340 C844 340 838 260 872 260 H1048 C1082 260 1076 340 1110 340"/></g>
-<circle cx="1110" cy="340" r="21" fill="#a371f7" opacity="0.22"/>
-<circle cx="1110" cy="340" r="11" fill="#a371f7" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:2.25s"/>
-<text x="866" y="204" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:1.80s">AI-dev-assistant #1980</text>
-<text x="866" y="231" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.90s"><tspan fill="#a371f7">merged</tspan><tspan dx="14" fill="#3fb950">+28</tspan><tspan dx="8" fill="#f85149">−24</tspan></text>
+<circle cx="237" cy="260" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:0.80s"/>
+<g class="light" style="animation-delay:1.50s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M130 340 C164 340 158 260 192 260 H308"/></g>
+<g class="light" style="animation-delay:1.50s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M130 340 C164 340 158 260 192 260 H308"/></g>
+<circle cx="308" cy="260" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:2.4s"/>
+<circle cx="308" cy="260" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:3.6s"/>
+<circle cx="308" cy="260" r="10" fill="#3fb950" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.30s"/>
+<text x="186" y="204" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:0.90s">register #68174</text>
+<text x="186" y="231" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.00s"><tspan fill="#3fb950">open</tspan><tspan dx="14" fill="#3fb950">+18</tspan><tspan dx="8" fill="#f85149">−0</tspan></text>
+<path d="M385 340 C419 340 413 420 447 420 H564" pathLength="1" fill="none" stroke="#3fb950" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:0.95s"/>
+<path d="M385 340 C419 340 413 420 447 420 H564" pathLength="1" fill="none" stroke="#3fb950" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:0.95s"/>
+<circle cx="385" cy="340" r="7" fill="#0a0e17" stroke="#9198a1" stroke-width="3.5" class="pop" style="animation-delay:0.95s"/>
+<circle cx="470" cy="420" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.25s"/>
+<circle cx="515" cy="420" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.33s"/>
+<g class="light" style="animation-delay:1.95s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M385 340 C419 340 413 420 447 420 H564"/></g>
+<g class="light" style="animation-delay:1.95s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M385 340 C419 340 413 420 447 420 H564"/></g>
+<circle cx="564" cy="420" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:2.4s"/>
+<circle cx="564" cy="420" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:3.6s"/>
+<circle cx="564" cy="420" r="10" fill="#3fb950" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:1.75s"/>
+<text x="441" y="462" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:1.35s">docs.churchcrm.io #549</text>
+<text x="441" y="489" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.45s"><tspan fill="#3fb950">open</tspan><tspan dx="14" fill="#3fb950">+14</tspan><tspan dx="8" fill="#f85149">−0</tspan></text>
+<path d="M640 340 C674 340 668 260 702 260 H818 C852 260 846 340 880 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
+<path d="M640 340 C674 340 668 260 702 260 H818 C852 260 846 340 880 340" pathLength="1" fill="none" stroke="#a371f7" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:1.40s"/>
+<circle cx="640" cy="340" r="7" fill="#0a0e17" stroke="#9198a1" stroke-width="3.5" class="pop" style="animation-delay:1.40s"/>
+<circle cx="747" cy="260" r="7" fill="#0a0e17" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:1.70s"/>
+<g class="light" style="animation-delay:2.40s"><circle r="10" fill="#a371f7" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M640 340 C674 340 668 260 702 260 H818 C852 260 846 340 880 340"/></g>
+<g class="light" style="animation-delay:2.40s"><circle r="10" fill="#a371f7" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M640 340 C674 340 668 260 702 260 H818 C852 260 846 340 880 340"/></g>
+<circle cx="880" cy="340" r="21" fill="#a371f7" opacity="0.22"/>
+<circle cx="880" cy="340" r="11" fill="#a371f7" stroke="#a371f7" stroke-width="3.5" class="pop" style="animation-delay:2.25s"/>
+<text x="696" y="204" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:1.80s">CRM #14622</text>
+<text x="696" y="231" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:1.90s"><tspan fill="#a371f7">merged</tspan><tspan dx="14" fill="#3fb950">+1</tspan><tspan dx="8" fill="#f85149">−0</tspan></text>
+<path d="M895 340 C929 340 923 420 957 420 H1074" pathLength="1" fill="none" stroke="#3fb950" stroke-width="16" stroke-opacity="0.2" stroke-linecap="round" class="draw" style="animation-delay:1.85s"/>
+<path d="M895 340 C929 340 923 420 957 420 H1074" pathLength="1" fill="none" stroke="#3fb950" stroke-width="4.5" stroke-opacity="1.0" stroke-linecap="round" class="draw" style="animation-delay:1.85s"/>
+<circle cx="895" cy="340" r="7" fill="#0a0e17" stroke="#9198a1" stroke-width="3.5" class="pop" style="animation-delay:1.85s"/>
+<circle cx="980" cy="420" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:2.15s"/>
+<circle cx="1025" cy="420" r="7" fill="#0a0e17" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:2.23s"/>
+<g class="light" style="animation-delay:2.85s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M895 340 C929 340 923 420 957 420 H1074"/></g>
+<g class="light" style="animation-delay:2.85s"><circle r="10" fill="#3fb950" opacity="0.35"/><circle r="4" fill="#ffffff"/><animateMotion dur="2.8s" begin="-1.40s" repeatCount="indefinite" path="M895 340 C929 340 923 420 957 420 H1074"/></g>
+<circle cx="1074" cy="420" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:2.4s"/>
+<circle cx="1074" cy="420" r="11" fill="none" stroke="#3fb950" stroke-width="2.5" class="pulse" style="animation-delay:3.6s"/>
+<circle cx="1074" cy="420" r="10" fill="#3fb950" stroke="#3fb950" stroke-width="3.5" class="pop" style="animation-delay:2.65s"/>
+<text x="951" y="462" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="22" font-weight="700" fill="#f0f6fc" class="pop" style="animation-delay:2.25s">CRM #14623</text>
+<text x="951" y="489" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="400" fill="#9198a1" class="pop" style="animation-delay:2.35s"><tspan fill="#3fb950">open</tspan><tspan dx="14" fill="#3fb950">+46</tspan><tspan dx="8" fill="#f85149">−0</tspan></text>
 </svg>

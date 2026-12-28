@@ -12,8 +12,12 @@ I'm a B.Tech Computer Science student at Pimpri Chinchwad University, Pune (2026
 <!-- PRS:START -->
 | Pull request | What it does | Status |
 | :-- | :-- | :-- |
+| [CRM #14622](https://github.com/ChurchCRM/CRM/pull/14622) | test(cypress): restore Hart assertion in repeated-check preview | Merged |
 | [AI-dev-assistant #1980](https://github.com/imDarshanGK/AI-dev-assistant/pull/1980) | Moves repeated file validation logic into shared helpers | Merged |
 | [wizlets #18](https://github.com/SathvikaSingoti/wizlets/pull/18) | The dashboard now shows which phones are still getting ready | Merged |
+| [CRM #14623](https://github.com/ChurchCRM/CRM/pull/14623) | test(php): cover outage fallback when renderer throws | Open |
+| [docs.churchcrm.io #549](https://github.com/ChurchCRM/docs.churchcrm.io/pull/549) | docs: problem payments leave US statements and Payments to Confirm lists | Open |
+| [register #68174](https://github.com/is-a-dev/register/pull/68174) | Add sumitp.is-a.dev | Open |
 | [klicky #524](https://github.com/Muneer320/klicky/pull/524) | Documentation link and Markdown checks for CI, with tests | Open |
 <!-- PRS:END -->
 
