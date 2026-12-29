@@ -19,6 +19,7 @@ As a beginner open-source contributor in KWoC 2026, my registered KWoC contribut
 | [docs.churchcrm.io #549](https://github.com/ChurchCRM/docs.churchcrm.io/pull/549) | docs: problem payments leave US statements and Payments to Confirm lists | Merged |
 | [AI-dev-assistant #1980](https://github.com/imDarshanGK/AI-dev-assistant/pull/1980) | Moves repeated file validation logic into shared helpers | Merged |
 | [wizlets #18](https://github.com/SathvikaSingoti/wizlets/pull/18) | The dashboard now shows which phones are still getting ready | Merged |
+| [thedev.id #1485](https://github.com/upsetdev/thedev.id/pull/1485) | Add sumitp.thedev.id | Open |
 | [register #68174](https://github.com/is-a-dev/register/pull/68174) | Add sumitp.is-a.dev | Open |
 | [klicky #524](https://github.com/Muneer320/klicky/pull/524) | Documentation link and Markdown checks for CI, with tests | Open |
 <!-- PRS:END -->
