@@ -14,14 +14,14 @@ As a beginner open-source contributor in KWoC 2026, my registered KWoC contribut
 <!-- PRS:START -->
 | Pull request | What it does | Status |
 | :-- | :-- | :-- |
-| [CRM #14623](https://github.com/ChurchCRM/CRM/pull/14623) | test(php): cover outage fallback when renderer throws | Merged |
-| [CRM #14622](https://github.com/ChurchCRM/CRM/pull/14622) | test(cypress): restore Hart assertion in repeated-check preview | Merged |
-| [docs.churchcrm.io #549](https://github.com/ChurchCRM/docs.churchcrm.io/pull/549) | docs: problem payments leave US statements and Payments to Confirm lists | Merged |
-| [AI-dev-assistant #1980](https://github.com/imDarshanGK/AI-dev-assistant/pull/1980) | Moves repeated file validation logic into shared helpers | Merged |
-| [wizlets #18](https://github.com/SathvikaSingoti/wizlets/pull/18) | The dashboard now shows which phones are still getting ready | Merged |
-| [thedev.id #1485](https://github.com/upsetdev/thedev.id/pull/1485) | Add sumitp.thedev.id | Open |
-| [register #68174](https://github.com/is-a-dev/register/pull/68174) | Add sumitp.is-a.dev | Open |
-| [klicky #524](https://github.com/Muneer320/klicky/pull/524) | Documentation link and Markdown checks for CI, with tests | Open |
+| [PuppetMon #187](https://github.com/opencodeiiita/PuppetMon/pull/187) | docs(january): add January contribution plan for sumitjp07 | Merged |
+| [wiiwooh #164](https://github.com/opencodeiiita/wiiwooh/pull/164) | docs: expand setup guide with page descriptions and troubleshooting (… | Merged |
+| [CRM #14851](https://github.com/ChurchCRM/CRM/pull/14851) | fix(family): identify member in group role errors | Open |
+| [CRM #14850](https://github.com/ChurchCRM/CRM/pull/14850) | docs(portal): clarify giving statement eligibility | Open |
+| [CRM #14844](https://github.com/ChurchCRM/CRM/pull/14844) | fix(volunteer): treat all-day events as whole day | Open |
+| [CRM #14837](https://github.com/ChurchCRM/CRM/pull/14837) | fix(admin): restore provider-only geocoding choices | Open |
+| [iqps-go #176](https://github.com/metakgp/iqps-go/pull/176) | feat(search): add since-year filter | Open |
+| [wiiwooh #170](https://github.com/opencodeiiita/wiiwooh/pull/170) | docs: add /dev/mock test report (#154) | Open |
 <!-- PRS:END -->
 
 ## Projects
