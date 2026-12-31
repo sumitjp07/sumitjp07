@@ -14,14 +14,14 @@ As a beginner open-source contributor in KWoC 2026, my registered KWoC contribut
 <!-- PRS:START -->
 | Pull request | What it does | Status |
 | :-- | :-- | :-- |
-| [PuppetMon #187](https://github.com/opencodeiiita/PuppetMon/pull/187) | docs(january): add January contribution plan for sumitjp07 | Merged |
-| [wiiwooh #164](https://github.com/opencodeiiita/wiiwooh/pull/164) | docs: expand setup guide with page descriptions and troubleshooting (… | Merged |
-| [CRM #14851](https://github.com/ChurchCRM/CRM/pull/14851) | fix(family): identify member in group role errors | Open |
-| [CRM #14850](https://github.com/ChurchCRM/CRM/pull/14850) | docs(portal): clarify giving statement eligibility | Open |
-| [CRM #14844](https://github.com/ChurchCRM/CRM/pull/14844) | fix(volunteer): treat all-day events as whole day | Open |
-| [CRM #14837](https://github.com/ChurchCRM/CRM/pull/14837) | fix(admin): restore provider-only geocoding choices | Open |
-| [iqps-go #176](https://github.com/metakgp/iqps-go/pull/176) | feat(search): add since-year filter | Open |
-| [wiiwooh #170](https://github.com/opencodeiiita/wiiwooh/pull/170) | docs: add /dev/mock test report (#154) | Open |
+| [pgQuant #208](https://github.com/pranshu05/pgQuant/pull/208) | feat(fixed-income): add Nelson-Siegel yield curve fit and evaluation | Merged |
+| [pgQuant #203](https://github.com/pranshu05/pgQuant/pull/203) | feat(fixed-income): add bond price, duration and convexity | Merged |
+| [CyberShield #132](https://github.com/DivyashreeR008/CyberShield/pull/132) | feat(client): add a top-level error boundary | Merged |
+| [GeekTalk #67](https://github.com/opencodeiiita/GeekTalk/pull/67) | feat(identity): add checksummed address encoding | Merged |
+| [wizlets #53](https://github.com/SathvikaSingoti/wizlets/pull/53) | feat(dashboard): add sound effects for the big screen | Open |
+| [TheLastHand #182](https://github.com/opencodeiiita/TheLastHand/pull/182) | feat(cards): add joker_long_watch     | Open |
+| [CP-Chronicles-2.0 #464](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/464) | feat: add Day 13 Problem 3 solution     | Open |
+| [CP-Chronicles-2.0 #463](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/463) | feat: add Day 13 Problem 2 solution | Open |
 <!-- PRS:END -->
 
 ## Projects
