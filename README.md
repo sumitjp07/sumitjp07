@@ -14,14 +14,14 @@ As a beginner open-source contributor in KWoC 2026, my registered KWoC contribut
 <!-- PRS:START -->
 | Pull request | What it does | Status |
 | :-- | :-- | :-- |
-| [pgQuant #208](https://github.com/pranshu05/pgQuant/pull/208) | feat(fixed-income): add Nelson-Siegel yield curve fit and evaluation | Merged |
-| [pgQuant #203](https://github.com/pranshu05/pgQuant/pull/203) | feat(fixed-income): add bond price, duration and convexity | Merged |
-| [CyberShield #132](https://github.com/DivyashreeR008/CyberShield/pull/132) | feat(client): add a top-level error boundary | Merged |
-| [GeekTalk #67](https://github.com/opencodeiiita/GeekTalk/pull/67) | feat(identity): add checksummed address encoding | Merged |
-| [wizlets #53](https://github.com/SathvikaSingoti/wizlets/pull/53) | feat(dashboard): add sound effects for the big screen | Open |
-| [TheLastHand #182](https://github.com/opencodeiiita/TheLastHand/pull/182) | feat(cards): add joker_long_watch     | Open |
-| [CP-Chronicles-2.0 #464](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/464) | feat: add Day 13 Problem 3 solution     | Open |
-| [CP-Chronicles-2.0 #463](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/463) | feat: add Day 13 Problem 2 solution | Open |
+| [GeekTalk #74](https://github.com/opencodeiiita/GeekTalk/pull/74) | feat(crypto): add ed25519 sign, verify, and detached signatures (#70) | Merged |
+| [GeekTalk #71](https://github.com/opencodeiiita/GeekTalk/pull/71) | feat(identity): add encrypted on-disk keystore (#68) | Merged |
+| [CP-Chronicles-2.0 #498](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/498) | Day 14 Problem 3 sumitjp07 | Merged |
+| [CP-Chronicles-2.0 #497](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/497) | Day 14 Problem 2 sumitjp07 | Merged |
+| [CP-Chronicles-2.0 #496](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/496) | Day 14 Problem 1 sumitjp07 | Merged |
+| [DisasterLens #149](https://github.com/opencodeiiita/DisasterLens/pull/149) | feat(flood-mapping): add reusable flood prediction pipeline (#144) | Open |
+| [Subsentry #605](https://github.com/opencodeiiita/Subsentry/pull/605) | feat(account): add full account data deletion flow and Danger Zone UI (#583) | Open |
+| [TrustBid #138](https://github.com/opencodeiiita/TrustBid/pull/138) | feat(contracts): implement AuctionHouse createAuction and NFT escrow (#132) | Open |
 <!-- PRS:END -->
 
 ## Projects
