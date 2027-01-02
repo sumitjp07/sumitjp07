@@ -14,14 +14,14 @@ As a beginner open-source contributor in KWoC 2026, my registered KWoC contribut
 <!-- PRS:START -->
 | Pull request | What it does | Status |
 | :-- | :-- | :-- |
+| [polyspan #79](https://github.com/GEARdHAX/polyspan/pull/79) | test: add unit tests for GoogleSheetsService helpers | Merged |
 | [GeekTalk #74](https://github.com/opencodeiiita/GeekTalk/pull/74) | feat(crypto): add ed25519 sign, verify, and detached signatures (#70) | Merged |
-| [GeekTalk #71](https://github.com/opencodeiiita/GeekTalk/pull/71) | feat(identity): add encrypted on-disk keystore (#68) | Merged |
-| [CP-Chronicles-2.0 #498](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/498) | Day 14 Problem 3 sumitjp07 | Merged |
-| [CP-Chronicles-2.0 #497](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/497) | Day 14 Problem 2 sumitjp07 | Merged |
-| [CP-Chronicles-2.0 #496](https://github.com/opencodeiiita/CP-Chronicles-2.0/pull/496) | Day 14 Problem 1 sumitjp07 | Merged |
+| [SnapMap #404](https://github.com/opencodeiiita/SnapMap/pull/404) | Improve map accuracy with highest-accuracy location fixes | Open |
+| [campusafterdark #171](https://github.com/opencodeiiita/campusafterdark/pull/171) | docs(detective): Rooftop Detective submission for @sumitjp07 (#2) | Open |
+| [campusafterdark #170](https://github.com/opencodeiiita/campusafterdark/pull/170) | docs(setup): add Godot 4.5 setup proof for @sumitjp07 (#1) | Open |
+| [campusafterdark #166](https://github.com/opencodeiiita/campusafterdark/pull/166) | Add Keeper arrow-key movement submission for issue #36 | Open |
+| [Subsentry #618](https://github.com/opencodeiiita/Subsentry/pull/618) | feat: persist display currency and add subscription export | Open |
 | [DisasterLens #149](https://github.com/opencodeiiita/DisasterLens/pull/149) | feat(flood-mapping): add reusable flood prediction pipeline (#144) | Open |
-| [Subsentry #605](https://github.com/opencodeiiita/Subsentry/pull/605) | feat(account): add full account data deletion flow and Danger Zone UI (#583) | Open |
-| [TrustBid #138](https://github.com/opencodeiiita/TrustBid/pull/138) | feat(contracts): implement AuctionHouse createAuction and NFT escrow (#132) | Open |
 <!-- PRS:END -->
 
 ## Projects
